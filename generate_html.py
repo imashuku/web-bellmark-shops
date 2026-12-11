@@ -1,6 +1,8 @@
 import json
 import html
 import os
+import sys
+from pathlib import Path
 
 # ============================================
 # 設定
@@ -57,6 +59,18 @@ category_order = [
     "買取・中古品販売",
     "その他"
 ]
+
+# おすすめ表示の追加指定（recommended_overrides.json）。元データのCSVは書き換えず、
+# 毎月の更新で generate_html.py が読み込むので、指定は次回以降も残る。
+_overrides_path = Path('recommended_overrides.json')
+if _overrides_path.exists():
+    _overrides = json.loads(_overrides_path.read_text(encoding='utf-8'))
+    _by_id = {str(s.get('id')): s for shops in shops_data.values() for s in shops}
+    for _item in _overrides.get('add', []):
+        _cid = str(_item['company_id'])
+        if _cid not in _by_id:
+            sys.exit(f"recommended_overrides.json: company_id {_cid}（{_item.get('name', '')}）が掲載データにありません。おすすめの指定を見直してください。")
+        _by_id[_cid]['is_recommend'] = True
 
 # カテゴリ数を計算
 category_count = len([c for c in shops_data.keys() if c in category_order])
