@@ -31,6 +31,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from listing_exclusions import apply_listing_exclusions
+
 HERE = Path(__file__).resolve().parent
 CSV_RE = re.compile(r"^(\d{8})_companies\.csv$")
 
@@ -149,7 +151,7 @@ def main() -> int:
     # ---- 2. JSON化 ----
     print("\n── 2/3 shops_data.json の生成 ──")
     from parse_csv import parse_shops  # noqa: E402
-    shops = parse_shops(str(fixed))
+    shops = apply_listing_exclusions(parse_shops(str(fixed)))
     total = sum(len(v) for v in shops.values())
 
     if not (MIN_SHOPS <= total <= MAX_SHOPS):

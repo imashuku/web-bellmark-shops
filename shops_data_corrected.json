@@ -668,25 +668,6 @@
       "promo_url_mb": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=237914.10000398&type=4&subid=0&u1=__key__"
     },
     {
-      "id": "291",
-      "name": "イオンボディオンラインショップ",
-      "identifier": "C002024",
-      "category_name": "美容・健康",
-      "logo_img_pc": "public/company/291/bebDgQJh7E3XyIl7Q6VJKCyYyBrIfZNN6MCtPqyj.jpg",
-      "logo_img_mb": "public/company/291/vB7QR1pDubDv6vzc3YyijwkQRcSPIestpM8On2Y1.jpg",
-      "explanation": "美と健康のライフスタイルショップ　「AEON BODY（イオンボディ）」は 全国のイオンモール9店舗とオンラインショップを展開する、＜100%イオングループ＞の専門店。 世界のオーガニックコスメ、ナチュラルフード、アロマなどバラエティ豊富な商品を1万点以上取り扱い。 「美容」　「癒し」　「食事」　「健康」より健やかに、より美しく生きたいという願いを、カラダの内と外から叶える。 そんな「イイモノ」と「いいコト」がたくさん見つかるショップです。",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "0.800",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "NULL",
-      "annotation_modal": "判定タイミング：受注時",
-      "order": 316,
-      "promo_url_pc": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=853358.4&type=4&subid=0&u1=__key__",
-      "promo_url_mb": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=853358.4&type=4&subid=0&u1=__key__"
-    },
-    {
       "id": "181",
       "name": "カタログ通販のセシール(cecile)",
       "identifier": "C003011",
@@ -1548,25 +1529,6 @@
       "order": 413,
       "promo_url_pc": "https://linksynergy.jrs5.com/fs-bin/click?id=gyHms9ppGus&offerid=204183.10000217&type=3&subid=0&u1=__key__",
       "promo_url_mb": "https://linksynergy.jrs5.com/fs-bin/click?id=gyHms9ppGus&offerid=204183.10000217&type=3&subid=0&u1=__key__"
-    },
-    {
-      "id": "332",
-      "name": "ダイエーネットショッピング",
-      "identifier": "NC003015",
-      "category_name": "ショッピングモール・総合通販",
-      "logo_img_pc": "public/company/332/Krskd4OivRsIkPGn2qm9PxBrCraOb8UeSdqpx37I.png",
-      "logo_img_mb": "public/company/332/mRqXnix73OcGTwNAcpef9ImCLHuQqzKRKYmOVMcr.png",
-      "explanation": "ダイエーネットショッピング（daiei）では、母の日・父の日・お中元・お歳暮からクリスマスケーキ・おせちなどのシーズンギフトの承りを致しております。また、お返しギフトとして最適な暮らしの贈り物SHOPにおいては全国無料配達にて承りをしております。その他、旬ギフトや産直米などその季節に是非食したい商品を取りそろえ生産地直送にてお届けをさせて頂いております",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "0.830",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "NULL",
-      "annotation_modal": "判定タイミング：最大60日",
-      "order": 422,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=887751593&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=887751593&vcptn=__key__"
     },
     {
       "id": "95",
@@ -3836,25 +3798,6 @@
       "order": 1343,
       "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889396234&vcptn=__key__",
       "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889396234&vcptn=__key__"
-    },
-    {
-      "id": "559",
-      "name": "女性専用ジムFURDI(ファディー)",
-      "identifier": "C001044",
-      "category_name": "インターネット・通信",
-      "logo_img_pc": "public/company/559/Ozfi0kwIYyVgmY8ntkSMggW4d70n7TODJMo0gFiv.png",
-      "logo_img_mb": "public/company/559/dYHrey6ty6Lrc5V60AkWfsci7DPX4qvjDk7fdqWM.png",
-      "explanation": "全国70店舗以上展開。王様のブランチやWBSにも掲載された女性専用ジム。\\n“大きなスマホ”で楽しくトレーニング！\\n定期カウンセリングで悩みや目標に的確アドバイス！",
-      "is_recommend": false,
-      "ir_text_front": "支援金は無料体験後、入会完了で",
-      "interest_rate": "2800.000",
-      "ir_unit": "点",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "虚偽、いたずら、重複、登録不備、注文キャンセル（クーリングオフ）、入会の確認が取れなかった場合、無料体験から入会まで90日以上かかる場合は対象外です。",
-      "annotation_modal": "判定タイミング：最大90日",
-      "order": 1509,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=891715096&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=891715096&vcptn=__key__"
     }
   ],
   "ペット・花": [
