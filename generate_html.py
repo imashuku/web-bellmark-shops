@@ -4,6 +4,8 @@ import os
 import sys
 from pathlib import Path
 
+from listing_exclusions import apply_listing_exclusions
+
 # ============================================
 # 設定
 # 通常は update_shops.py が SHOPS_DATE を渡すので、ここを手で触る必要はない。
@@ -14,7 +16,7 @@ CURRENT_DATE = os.environ.get("SHOPS_DATE", "2026年8月現在")
 
 # JSONデータを読み込む
 with open('shops_data.json', 'r', encoding='utf-8') as f:
-    shops_data = json.load(f)
+    shops_data = apply_listing_exclusions(json.load(f))
 
 # 総店舗数を自動計算
 total_shops = sum(len(shops) for shops in shops_data.values())
