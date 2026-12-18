@@ -764,26 +764,6 @@ allShopsData = {
       "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889459040&vcptn=__key__"
     },
     {
-      "id": "480",
-      "name": "DEPACO",
-      "identifier": "C002033",
-      "category_id": 12,
-      "category_name": "美容サービス",
-      "logo_img_pc": "public/company/480/dW80e1oiccPWf3UOptpnfH4ATousREKdE6n1eU04.png",
-      "logo_img_mb": "public/company/480/N9KGs4UcQVqXAbu2hAABmSZuvM4zpjMIznVLK7Qs.png",
-      "explanation": "株式会社大丸松坂屋百貨店が運営しております「コスメ専門オンラインストア」です。\\n百貨店運営オンラインショップならではの安心感！\\n税込5,400円以上のお買い上げで送料無料！",
-      "is_recommend": false,
-      "ir_text_front": "支援金は購入完了で",
-      "interest_rate": "1.140",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "虚偽、いたずら、重複、登録不備、注文キャンセル（クーリングオフ）は対象外です。",
-      "annotation_modal": "判定タイミング：最大45日",
-      "order": 1433,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889462555&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889462555&vcptn=__key__"
-    },
-    {
       "id": "556",
       "name": "ドクターシーラボ公式オンラインショップ",
       "identifier": "C002041",
@@ -1290,26 +1270,6 @@ allShopsData = {
       "order": 406,
       "promo_url_pc": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=244415.10003215&type=4&subid=0&u1=__key__",
       "promo_url_mb": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=244415.10003215&type=4&subid=0&u1=__key__"
-    },
-    {
-      "id": "144",
-      "name": "大丸松坂屋オンラインストア",
-      "identifier": "C003013",
-      "category_id": 11,
-      "category_name": "ファッション・ショッピングモール",
-      "logo_img_pc": "public/company/144/oounNu87GYpvwGxuCA3069uwqEe9Pq9cdioJSyUW.jpg",
-      "logo_img_mb": "public/company/144/s3cs6wZR5V1QbdNLGMkpVAvTi5pnsbGDv2WK5BIA.jpg",
-      "explanation": "大丸松坂屋百貨店が運営するWEB通販サイトです。\\nお中元やお歳暮などのシーズンギフトのほか、お祝いや内祝いなどのギフト、\\nデパ地下グルメ、百貨店コスメなどを取り扱っております。",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "1.280",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "商品購入（消費税・送料・手数料は購入金額に含まれません）＋ご入金（虚偽、いたずら、キャンセル、不備、返品は不可）\\n【成果対象外】\\n・化粧品（一部を除く）\\n・DEPACO経由でのご購入\\n・Internet Explorer での購入\\n※カテゴリ「ビューティー」からは「DEPACO」（コスメの情報メディア＆オンラインストア）に遷移しますが、DEPACO経由の購入は成果対象外となります。",
-      "annotation_modal": "判定タイミング：最大15日",
-      "order": 407,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=887739714&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=887739714&vcptn=__key__"
     },
     {
       "id": "109",
