@@ -1089,26 +1089,6 @@
       "promo_url_mb": "https://linksynergy.jrs5.com/fs-bin/click?id=gyHms9ppGus&offerid=289482.93&type=4&subid=0&u1=__key__"
     },
     {
-      "id": "109",
-      "name": "高島屋オンラインストア",
-      "identifier": "C003014",
-      "category_id": 11,
-      "category_name": "総合通販・百貨店",
-      "logo_img_pc": "public/company/109/Mr0Wh89dD5WJCvUa7ArGi9garDw2T2hImpoVEjcQ.gif",
-      "logo_img_mb": "public/company/109/Mr0Wh89dD5WJCvUa7ArGi9garDw2T2hImpoVEjcQ.gif",
-      "explanation": "高島屋オンラインストア（TAKASHIMAYA ONLINESTORE）は高島屋公式の通販サイト。お中元やお歳暮など、季節の贈り物や各種ギフトをはじめ、ご自宅用にもおすすめの人気のフード・スイーツ、ファッションブランドのトレンドアイテムが勢揃い。取り扱いブランドは1000以上！高島屋限定商品や、SALE・アウトレットコーナーなどのお買得品も充実。特選リビング、ブランドファッション、人気コスメ、ベビー・マタニティ、スポーツ・ホビー用品まで幅広くラインアップしております。",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "0.800",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "商品購入＋ご入金（虚偽、いたずら、キャンセル、不備、返品は不可）　以下についてはポイント付与対象外となります。・消費税・送料・カタログギフトのシステム料・タカシマヤ通信販売にてご購入の商品（カタログ商品番号での注文、コールセンターでの注文含む）・タカシマヤファッションスクエアにてご購入の商品・ローズキッチンにてご購入の商品・セクレタリーサービスにてご購入の商品・ご注文のキャンセル、返品などがあった場合・https://www.takashimaya.co.jp/shoppingドメイン以外のページからの商品購入",
-      "annotation_modal": "判定タイミング：最大50日",
-      "order": 408,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=885282980&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=885282980&vcptn=__key__"
-    },
-    {
       "id": "180",
       "name": "通販のディノス オンラインショップ",
       "identifier": "C003015",
