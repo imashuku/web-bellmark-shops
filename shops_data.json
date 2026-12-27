@@ -3785,26 +3785,6 @@
   ],
   "フラワー・ギフト": [
     {
-      "id": "157",
-      "name": "シャディ ギフトモール",
-      "identifier": "C014001",
-      "category_id": 7,
-      "category_name": "フラワー・ギフト",
-      "logo_img_pc": "public/company/157/52v3EOvLe4acSm9ABJnHNi4pQMsyxcxUqROgINql.jpg",
-      "logo_img_mb": "public/company/157/52v3EOvLe4acSm9ABJnHNi4pQMsyxcxUqROgINql.jpg",
-      "explanation": "「シャディ（shaddy）ギフトモールは、ギフト専門店『シャディ株式会社』の公式通販サイトです。・創業1926年の全国約3000店が加盟する地域密着の店舗・新規会員登録＆メルマガ登録頂くと5000円以上で使える500円クーポン◆取扱い商品　カタログギフト、食品、お酒、雑貨、家電、石鹸洗剤等◆無料サービス　のし、包装、ラッピング、紙袋　写真・動画を使ったオリジナルギフトカード※一部、産地直送品等不可の商品もございます",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "2.230",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "商品購入＋ご入金（虚偽、いたずら、キャンセル、不備、返品は不可）",
-      "annotation_modal": "判定タイミング：最大120日",
-      "order": 1400,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=885287018&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=885287018&vcptn=__key__"
-    },
-    {
       "id": "278",
       "name": "e87.com(千趣会イイハナ)",
       "identifier": "C014002",
