@@ -1073,25 +1073,6 @@
       "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=885308046&vcptn=__key__"
     },
     {
-      "id": "66",
-      "name": "ニッセン",
-      "identifier": "C003017",
-      "category_name": "ファッション・通販",
-      "logo_img_pc": "public/company/66/u7KKu7n1iUDcmhHo6zX4uRKa6or8Zbbi0sdgUo4l.jpg",
-      "logo_img_mb": "public/company/66/u7KKu7n1iUDcmhHo6zX4uRKa6or8Zbbi0sdgUo4l.jpg",
-      "explanation": "カタログ通販ニッセン（nissen）のオンラインサイトです。ファッションからインテリア・生活雑貨まで幅広い品揃えです。毎週水曜更新のセールなど、お得情報が盛りだくさん!",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "0.400",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "【成果対象外】\\n成果対象外について\\n(1)消費税、送料、手数料、サービス料、アプリ経由の購入\\n\\n(2)Alinoma（アリノマ）での購入商品\\n\\n(3)定期便・頒布会商品の2回目以降\\n\\n(4)その他、ニッセンオンラインと決済方法が異なる商品\\n\\n(5)その他、支払が発生しない懸賞・モニターなどの応募、カタログ請求\\n\\n(6)虚偽、悪戯、キャンセル、返品・交換の場合\\n\\n※オンライン購入後、コールセンターまたは問い合わせフォームにて問い合わせをし、購入内容（購入商品・購入方法・送付方法等）を変更した場合は対象外です。",
-      "annotation_modal": "判定タイミング：受注日翌日\\n\\n2021年9月7日よりポイントの加算率・判定タイミングが変更となりました。",
-      "order": 410,
-      "promo_url_pc": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=966106.10006438&type=4&subid=0&u1=__key__",
-      "promo_url_mb": "https://click.linksynergy.com/fs-bin/click?id=gyHms9ppGus&offerid=966106.10006438&type=4&subid=0&u1=__key__"
-    },
-    {
       "id": "326",
       "name": "PayPayモール（ペイペイ）",
       "identifier": "NC003014",
