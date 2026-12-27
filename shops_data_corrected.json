@@ -2601,25 +2601,6 @@
       "promo_url_mb": "NULL"
     },
     {
-      "id": "220",
-      "name": "L.L.Bean",
-      "identifier": "C001005",
-      "category_name": "その他",
-      "logo_img_pc": "public/company/220/2SzjBftJRnW8eRrfLiAtuKN05LpOLUI4LgWuYhBY.gif",
-      "logo_img_mb": "public/company/220/2SzjBftJRnW8eRrfLiAtuKN05LpOLUI4LgWuYhBY.gif",
-      "explanation": "米国メイン州にて1912年創業の、品質にこだわる世界中のお客様から選ばれてきたアウトドア・ブランド。キャンプ、ハイキング、スポーツに適した機能性ウエア、着心地良いカジュアルウエア、シューズ、リュックなど。",
-      "is_recommend": false,
-      "ir_text_front": "支援金は\\n購入金額の",
-      "interest_rate": "0.850",
-      "ir_unit": "%",
-      "ir_text_after": "ベルマーク点数として自動加算",
-      "annotation": "商品購入＋ご入金（虚偽、いたずら、キャンセル、不備、返品は不可）",
-      "annotation_modal": "判定タイミング：最大45日",
-      "order": 205,
-      "promo_url_pc": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=886314795&vcptn=__key__",
-      "promo_url_mb": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=886314795&vcptn=__key__"
-    },
-    {
       "id": "214",
       "name": "プーマ オンラインストア",
       "identifier": "C001021",
